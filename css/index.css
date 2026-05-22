@@ -1,0 +1,362 @@
+/* ==================== Start General Style ================ */
+
+.float-left {
+  float: left;
+}
+.float-right {
+  float: right;
+}
+.container {
+  width: 85%;
+  margin: auto;
+}
+/* .div img {
+  display: block;
+  width: 100%;
+} */
+
+body {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+button {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 500;
+}
+
+.w-25 {
+  width: 25%;
+}
+
+.w-30 {
+  width: 30%;
+}
+.w-35 {
+  width: 35%;
+}
+
+.w-40 {
+  width: 40%;
+}
+
+.w-45 {
+  width: 45%;
+}
+
+.w-50 {
+  width: 50%;
+}
+
+.w-60 {
+  width: 60%;
+}
+
+.w-95 {
+  width: 95%;
+}
+.w-97 {
+  width: 97%;
+}
+
+.py-section {
+  padding-block: 100px;
+}
+
+.middle {
+  margin-inline: 5%;
+}
+
+.clear {
+  clear: both;
+}
+
+/* ==================== endGeneral Style ================ */
+
+/* ==================== Start Hero-Section 1 (Heading) Style ================ */
+
+.heading-content h1 {
+  font-size: 60px;
+}
+.heading-content p {
+  font-size: 20px;
+  color: #4a5565;
+}
+
+.heading-content button {
+  padding: 16px 32px;
+}
+
+.heading-content .first-button {
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  border-radius: 10%;
+  margin-right: 20px;
+  cursor: pointer;
+  border: none;
+}
+.heading-content .Second-button {
+  background-color: transparent;
+  font-size: 18px;
+  border-radius: 10%;
+  border-color: #4a5565;
+  color: #4a5565;
+  cursor: pointer;
+}
+
+.heading-image img {
+  width: 75%;
+  border-radius: 5%;
+}
+
+/* ==================== End Hero-Section 1 (Heading )Style ================ */
+
+/* ==================== Start Section 2 Style ================ */
+
+.Allcard {
+  text-align: center;
+}
+
+.Why-Choose-Us-content h2 {
+  font-size: 40px;
+}
+.Why-Choose-Us-content p {
+  font-size: 20px;
+  color: #4a5565;
+}
+
+.Allcard .card1 {
+  background-color: #dbeafe;
+
+  border-color: #bedbff;
+}
+.Allcard .card2 {
+  background-color: #d0fae5;
+}
+.Allcard .card3 {
+  background-color: #f3e8ff;
+}
+.Allcard .card1,
+.Allcard .card2,
+.Allcard .card3 {
+  padding: 2% 2%;
+  border-radius: 10%;
+  height: auto;
+}
+
+.py-area50 {
+  padding-top: 50px;
+}
+
+.Why-Choose-Us-content {
+  text-align: center;
+}
+.More-image img {
+  width: 100%;
+  border-radius: 5%;
+  margin-top: 10%;
+}
+
+.More-Than-Just-a-Gym-content ul li {
+  list-style: none;
+  border-left: black 5px solid;
+  padding-left: 5%;
+}
+
+.More-Than-Just-a-Gym-content p {
+  font-size: 16px;
+  color: #4a5565;
+}
+
+.More-Than-Just-a-Gym-content h2 {
+  font-size: 30px;
+  padding-left: 8%;
+}
+
+.More-Than-Just-a-Gym-content h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.More-Than-Just-a-Gym-content .list {
+  text-decoration: none;
+}
+
+/* ==================== End Section 2 Style ================ */
+
+/* ==================== Start Section 3 Style ================ */
+
+.Testmonials-content {
+  text-align: center;
+}
+
+.Testmonials-content h2 {
+  font-size: 36px;
+}
+.Testmonials-content p {
+  color: #4a5565;
+  font-size: 20px;
+}
+
+.Allcard-opinion img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.Allcard-opinion .card1,
+.Allcard-opinion .card2,
+.Allcard-opinion .card3 {
+  padding: 2% 2%;
+  border-radius: 10%;
+  height: auto;
+}
+.Allcard-opinion .card1 {
+  background-color: #eff6ff;
+  border: solid #cae2ff 2px;
+}
+.Allcard-opinion .card2 {
+  background-color: #ecfdf5;
+  border: solid #b7f6da 2px;
+}
+.Allcard-opinion .card3 {
+  background-color: #faf5ff;
+  border: solid #edddff 2px;
+}
+
+.AvatarName {
+  margin-left: 5%;
+}
+.AvatarName p {
+  margin-top: 0;
+  color: #4a5565;
+}
+
+.AvatarName h4 {
+  color: black;
+}
+.Allcard-opinion .card1,
+.Allcard-opinion .card2,
+.Allcard-opinion .card3 p {
+  color: #4a5565;
+}
+
+.all-stat-boxes {
+  border: solid #e9eef4 2px;
+  border-radius: 10%;
+}
+.stats-container .stat-box {
+  background-color: #f1f5f9;
+  text-align: center;
+}
+
+.all-stat-boxes h4 {
+  font-size: 36px;
+  margin-bottom: 0;
+}
+.all-stat-boxes p {
+  font-size: 16px;
+  color: #4a5565;
+  margin-top: 0px;
+  padding: 5%;
+}
+
+/* ==================== End Section 3 Style ================ */
+
+/* ==================== Start Section 4 Style ================ */
+.membership-head {
+  text-align: center;
+}
+.membership-head h2 {
+  font-size: 36px;
+}
+.membership-head p {
+  font-size: 16px;
+  color: #4a5565;
+}
+.form-container {
+  background-color: #f9fafb;
+  border-radius: 5%;
+  width: 70%;
+  margin: auto;
+}
+
+.form-group {
+  margin-bottom: 40px;
+}
+
+.form-row .form-group:first-child {
+  margin-right: 5%;
+}
+
+label {
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 2%;
+  color: #364153;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 18px;
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+textarea {
+  height: 80px;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.policy {
+  font-size: 16px;
+  text-align: center;
+  color: #4a5565;
+  margin-bottom: 5%;
+}
+
+/* ==================== End Section 4 Style ================ */
+
+/* ==================== Start Section 6 (Footer)  Style ================ */
+/* ==================== End Section 6(Footer)  Style ================ */
+
+/* Test color use for help  */
+
+.test1 {
+  background-color: red;
+}
+.test2 {
+  background-color: blue;
+}
+.test3 {
+  background-color: yellow;
+}
+.test4 {
+  background-color: green;
+}
+.test5 {
+  background-color: violet;
+}
+.test6 {
+  background-color: brown;
+}
